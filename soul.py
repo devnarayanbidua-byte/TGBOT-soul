@@ -8,7 +8,7 @@ from telegram.constants import ChatAction
 from telegram.ext import Application, CommandHandler, ContextTypes
 from github import Github, InputGitTreeElement, Auth
 
-TELEGRAM_TOKEN = '7607442646'
+TELEGRAM_TOKEN = '7092421248:AAH7o6xQAQZMjsmpkWD1m6sC1_D_WnDRIc0'
 
 ADMIN_IDS = {jo}
 DATA_FILE = 'soul.json'
